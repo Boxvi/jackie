@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #fdf8f2;
+    color: #3a2030;
+    font-family: 'Crimson Pro', Georgia, serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::selection {
+    background-color: #ffc0d0;
+    color: #4a0018;
+  }
+
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: #fdf8f2; }
+  ::-webkit-scrollbar-thumb {
+    background: #f5b3c6;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #e05080;
+  }
+}
+
+@layer components {
+  .font-display { font-family: 'Cormorant Garamond', Georgia, serif; }
+  .font-body    { font-family: 'Crimson Pro', Georgia, serif; }
+  .font-ui      { font-family: 'DM Sans', sans-serif; }
+}
+
+/* Petal background animation override for varied speeds */
+.petal-1  { animation-duration: 7s;  animation-delay: 0s; }
+.petal-2  { animation-duration: 9s;  animation-delay: 1.2s; }
+.petal-3  { animation-duration: 6s;  animation-delay: 2.5s; }
+.petal-4  { animation-duration: 11s; animation-delay: 0.8s; }
+.petal-5  { animation-duration: 8s;  animation-delay: 3.6s; }
+.petal-6  { animation-duration: 10s; animation-delay: 4.2s; }
+.petal-7  { animation-duration: 7.5s;animation-delay: 5s;   }
+.petal-8  { animation-duration: 9.5s;animation-delay: 1.8s; }
+.petal-9  { animation-duration: 6.5s;animation-delay: 6.1s; }
+.petal-10 { animation-duration: 12s; animation-delay: 0.3s; }
+.petal-11 { animation-duration: 8.5s;animation-delay: 7.4s; }
+.petal-12 { animation-duration: 7s;  animation-delay: 2.1s; }
